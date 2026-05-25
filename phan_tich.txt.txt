@@ -1,0 +1,5 @@
+Phân tích: Vì sao dùng Parameterized {} tối ưu hơn dấu +
+
+- Khi dùng dấu +, Java phải thực hiện phép cộng chuỗi ngay cả khi log level đó bị tắt → gây lãng phí CPU và bộ nhớ.
+- Với cú pháp Parameterized {} của SLF4J, chuỗi chỉ được dựng khi log level thực sự được bật → hiệu năng cao hơn.
+- Cú pháp {} giúp code gọn gàng, dễ đọc, tránh lỗi khi copy-paste và tự động hóa tốt hơn.
